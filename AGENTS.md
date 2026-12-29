@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Password analysis is pure code in `src/lib/password-strength.ts` and runs only in the browser; password values live in React state only and never reach server functions, routes, URLs or storage. Why: the product promise is that passwords are never saved or sent.
